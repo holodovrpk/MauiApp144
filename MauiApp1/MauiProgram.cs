@@ -3,7 +3,7 @@
 namespace MauiApp1
 {
     public static class MauiProgram
-    {
+    {//gdfhdfhfgh
         public static MauiApp CreateMauiApp()
         {
             var builder = MauiApp.CreateBuilder();
